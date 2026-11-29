@@ -18,18 +18,10 @@ function connectVote(buttonId, scoreId) {
     });
 }
 
-// Original female singers
 connectVote("vote-odeya", "votes-odeya");
 connectVote("vote-jasmin", "votes-jasmin");
 connectVote("vote-noa", "votes-noa");
 connectVote("vote-edenb", "votes-edenb");
-
-// New female singers
-connectVote("vote-charli", "votes-charli");
-connectVote("vote-grimes", "votes-grimes");
-connectVote("vote-fka-twigs", "votes-fka-twigs");
-
-// Male singers
 connectVote("vote-omer", "votes-omer");
 connectVote("vote-osher", "votes-osher");
 connectVote("vote-static", "votes-static");
